@@ -1,0 +1,17 @@
+{
+  "cities": ["上海", "北京", "深圳", "杭州", "西安"],
+  "salary_floor": {"上海": 20, "北京": 20, "深圳": 18, "杭州": 16, "西安": 15},
+  "platforms": ["猎聘", "BOSS直聘", "智联招聘", "LinkedIn"],
+  "daily_apply_limit": 10,
+  "max_per_company_per_day": 2,
+  "apply_grades": ["S-优先投递", "A-重点推荐"],
+  "scan_time": "07:00",
+  "apply_time": "10:00",
+  "timezone": "Asia/Shanghai",
+  "queries": {
+    "猎聘": ["FDE", "AI解决方案", "大模型应用", "AI应用开发", "AI售前", "技术布道", "开发者关系", "信创", "嵌入式Linux", "虚拟化"],
+    "BOSS直聘": ["FDE", "前沿部署工程师", "AI应用交付", "AI解决方案", "AI售前", "技术布道", "DevRel", "开发者生态", "大模型应用开发", "Agent开发", "信创", "嵌入式Linux", "虚拟化"],
+    "智联招聘": ["FDE", "前沿部署", "AI交付", "AI解决方案", "AI售前", "技术布道", "开发者关系", "开发者生态", "大模型应用", "Agent开发", "信创", "嵌入式Linux", "虚拟化"],
+    "LinkedIn": ["FDE", "Forward Deployed Engineer", "AI Solutions", "AI Application", "Developer Relations", "DevRel", "AI Solutions Architect"]
+  }
+}
