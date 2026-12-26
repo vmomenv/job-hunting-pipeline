@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Local config / secrets / browser state
+/config.json
+/config.local.json
+.env
+.env.*
+*.pem
+*.key
+id_rsa*
+cookies*.json
+storage-state*.json
+browser-profiles/
+*.sqlite
+*.db
+
+# Job workspace outputs and private data
+/岗位归档/
+/投递记录.json
+/out/
+/tmp/
+*.log
+
+# OS / editors
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
